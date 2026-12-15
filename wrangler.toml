@@ -3,7 +3,7 @@ pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 
 [vars]
-ADMIN = "Tj989Edge2026"
+ADMIN = "tj19860611"
 KEY = "tj989sub"
 
 [[kv_namespaces]]
