@@ -1,8 +1,18 @@
-name = "v20251104"
-main = "_worker.js"
+name = "et989c"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[vars]
+ADMIN = "Tj989Edge2026"
+KEY = "tj989sub"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "0f779950ff474bc8aaf2ce4a80ff8cd1"
+
+
+
+
+
+
+
